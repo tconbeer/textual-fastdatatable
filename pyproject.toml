@@ -34,7 +34,7 @@ dev = [
     "pyinstrument>=5,<6",
     # scripts/benchmark.py loads the same data with pandas and polars, to compare
     # this widget against Textual's built-in DataTable
-    "pandas>=2,<3",
+    "pandas>=3,<4",
     "polars>=1,<2",
 ]
 static = [
@@ -47,7 +47,7 @@ test = [
     "pytest-asyncio==1.5.0",
     "pytest-textual-snapshot==1.1.0",
     "polars==1.44.2",
-    "pandas>=2,<3", # to test that pandas DataFrames are accepted
+    "pandas>=3,<4", # to test that pandas DataFrames are accepted
 ]
 
 
